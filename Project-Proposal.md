@@ -18,6 +18,12 @@ Vanilla JavaScript, CSS, and HTML
 
 ## Wireframes
 
+
+![metal bugs wireframe](https://user-images.githubusercontent.com/77421536/116161846-6343be80-a6a9-11eb-9ca4-b3ad0ed4e8cf.jpg)
+
+![metal bugs wireframe1](https://user-images.githubusercontent.com/77421536/116161850-63dc5500-a6a9-11eb-9f66-1031a57603df.jpg)
+
+
 ## Implementation Timeline
 
 Day 1: Set up character/weapon models and background. 
