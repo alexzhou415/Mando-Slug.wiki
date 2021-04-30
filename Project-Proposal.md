@@ -1,6 +1,6 @@
 ## Background
 
-Metal Shrug is a side-scrolling shooter game where the player must shoot enemies and avoid getting hit by them. The player starts off with 3 lives and loses one each time an enemy hits the player. The default weapon is a pistol, but more effective weapons can be picked up as the player advances through the level. The object of the game is to defeat each boss at the end of the level(s).
+Mando Slug is a side-scrolling shooter game where the player must shoot enemies and avoid getting hit by them. The player starts off with 3 lives and loses one each time an enemy hits the player. The default weapon is a pistol, but more effective weapons can be picked up as the player advances through the level. The object of the game is to defeat each boss at the end of the level(s).
 
 ## MVPs
 
@@ -19,9 +19,9 @@ Vanilla JavaScript, CSS, and HTML
 ## Wireframes
 
 
-![metal shrug wireframe](https://user-images.githubusercontent.com/77421536/116161846-6343be80-a6a9-11eb-9ca4-b3ad0ed4e8cf.jpg)
+![mando slug wireframe](https://user-images.githubusercontent.com/77421536/116161846-6343be80-a6a9-11eb-9ca4-b3ad0ed4e8cf.jpg)
 
-![metal shrug wireframe1](https://user-images.githubusercontent.com/77421536/116161850-63dc5500-a6a9-11eb-9f66-1031a57603df.jpg)
+![mando slug wireframe1](https://user-images.githubusercontent.com/77421536/116161850-63dc5500-a6a9-11eb-9f66-1031a57603df.jpg)
 
 
 ## Implementation Timeline
