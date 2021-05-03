@@ -7,8 +7,8 @@ Mando Slug is a side-scrolling shooter game where the player must shoot enemies 
 Features include:
 * Character and weapon models to be controlled by player
 * Ability to remove enemies by shooting them.
-* Different shot mechanics depending on the weapon type
-* Unique enemy behavior depending on type
+* Fluid shooting mechanics and game animation
+* Basic threatening enemy behavior 
 
 Project will also have a production README and title screen with instructions.
 
